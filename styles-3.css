@@ -1,0 +1,72 @@
+body{
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    display: flex;
+    flex-direction: row;
+    margin: auto;
+}
+.container{
+    position: relative;
+    top: 50px;
+    left: 200px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+    border: #b8b8b8 solid 7px;
+    background-color: #f5f5f5;
+    width: 1000px;
+    height: 350px;
+}
+.pack{
+    position: static;
+    background-color: #ffffff;
+    height: 300px;
+    width: 190px;
+    border-radius: 6%;
+    background-color: aliceblue;
+    text-align: center;
+    font-size: 15px;
+    font-weight: bold;
+    box-shadow: 0px 0px 1px 1px #aaaaaa;
+}
+.pack:hover{
+    cursor: pointer;
+    transform: scale(1.15);
+    transition: all 0.3s ease-in-out;
+    position: relative; z-index: 2;
+}
+.top{
+    margin-top: 18px;
+    margin-bottom: 9px;
+    font-size: 20Spx;
+    font-weight: bold;
+}
+.price{
+    margin-top: 10px;
+    margin-bottom: 0px;
+    font-size: 35px;
+    font-weight: bold;
+}
+.permonth{
+    color: #cecece;
+    margin-top: 3px;
+    margin-bottom: 0px;
+    font-size: 15px;
+    font-weight: bold;
+}
+p{
+    margin-top: 7px;
+    margin-bottom: 6px;
+}
+.BUY{
+    object-position: center;
+    height: 32px;
+    width: 80px;
+    color: white;
+    align-content:center;
+    border-radius:7%;
+    margin-left:53px;
+    margin-top:26px;
+}
